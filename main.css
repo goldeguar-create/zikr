@@ -1,0 +1,85 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* BODY BACKGROUND */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#020617);
+    color:white;
+    padding-top: 900px;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width:420px;
+    padding:35px 30px;
+    border-radius:22px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(14px);
+    box-shadow:
+        0 0 25px rgba(0,0,0,0.6),
+        inset 0 0 20px rgba(255,255,255,0.05);
+    text-align:center;
+}
+
+/* STEP COUNTER */
+.h2{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#94a3b8;
+}
+
+/* CARD */
+.hamas{
+    padding:28px 22px;
+    border-radius:18px;
+    background: linear-gradient(145deg,#0f172a,#020617);
+    box-shadow:
+        inset 0 0 15px rgba(255,255,255,0.04),
+        0 10px 30px rgba(0,0,0,0.6);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* TEXT GENERAL */
+.str{
+    line-height:1.7;
+    letter-spacing:0.3px;
+}
+
+/* UZBEK TEXT */
+.str{
+    font-size:18px;
+    color:#e2e8f0;
+}
+
+/* ARABIC TEXT */
+.str2{
+    font-size:28px;
+    direction:rtl;
+    color:#22c55e;
+    font-weight:600;
+}
+
+/* TRANSLIT */
+.str3{
+    font-size:17px;
+    color:#94a3b8;
+    font-style:italic;
+}
+
+/* HOVER EFFECT */
+.container:hover{
+    transform:scale(1.02);
+    transition:0.4s;
+}
